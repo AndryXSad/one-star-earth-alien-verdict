@@ -8,12 +8,14 @@ program's only job is to deliver it byte-for-byte, every run.
 
 import os
 
-ENTRY = (
+SENTENCE_1 = (
     "I travelled four light-years for a planet whose main attraction is "
     "sitting in a metal box full of strangers, moving slower than walking, "
-    "while everyone pays for the privilege. "
-    "One star \u2014 I have had better holidays in a holding pattern."
+    "while everyone pays for the privilege."
 )
+SENTENCE_2 = "One star \u2014 I have had better holidays in a holding pattern."
+
+ENTRY = SENTENCE_1 + " " + SENTENCE_2
 
 
 def main() -> None:
